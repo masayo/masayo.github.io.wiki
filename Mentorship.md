@@ -10,7 +10,8 @@ _HTML5, CSS Brush up_
 * Code sample: nav/contents layout using HTML5
 
 #### Week 3:  Oct 16
-_HTML5 Week 2_
+_HTML5/CSS Week 2_
+* go though [HTML Basic Tutorials](https://www.w3schools.com/html/html_xhtml.asp)
 * Working Sample: drag&drop using HTML5
 
 #### Week 4:  Oct 23
