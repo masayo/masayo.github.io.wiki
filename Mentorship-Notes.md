@@ -1,22 +1,26 @@
 ## Goal 
-* Build the [new TripShow page](https://concur.invisionapp.com/share/CSBS8ZFZA#/222435416_03_Trip_Show_Default) with HTML
-* Jr Platform Dev requirements (TripIt)
+* Build the [new TripShow page](https://concur.invisionapp.com/share/CSBS8ZFZA#/222435416_03_Trip_Show_Default) with HTML5
+* Meet TripIt's Jr Platform Dev requirements as much as possible
 
 ## Schedule 
-* Week 1:  Oct 2
-HTML5, CSS Brush up
+#### Week 1 & 2:  Oct 2-9
++ HTML5, CSS Brush up
+** Take HTML5 Training for Web Developers course on SuccessFactor
+** Set up the dev environment
+** Code sample: nav/contents layout using HTML5
+
 Working Sample: nav/contents layout using HTML5
-* Week 2:  Oct 9
+* Week 3:  Oct 16
 Javascript Basics
 Working Sample: drag&drop using HTML5
-* Week 3:  Oct 16
+* Week 4:  Oct 23
 Advanced Javascript
 Angular/React
 Sample
-* Week 4:  Oct 23
+* Week 5:  Oct 30
 IOS Development - UI
 Sample
-* Week 5:  Oct 30 - Week 8:  Nov 20
+* Week 6:  Oct 30 - Week 8:  Nov 20
 TBD
 
 ## Course options
