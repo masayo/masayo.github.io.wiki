@@ -1,1 +1,1 @@
-<a href="https://github.com/masayo/masayo.github.io/wiki/Mentorship-Notes"><img src="http://xaharts.org/funny/i/gitopuss/github-octocat_yes-we-code.jpg" width="300"></a>
+<a href="https://github.com/masayo/masayo.github.io/wiki/Mentorship"><img src="http://xaharts.org/funny/i/gitopuss/github-octocat_yes-we-code.jpg" width="300"></a>
