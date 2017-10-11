@@ -1,6 +1,6 @@
 ## Goal 
 * Build the [new TripShow page](https://concur.invisionapp.com/share/CSBS8ZFZA#/222435416_03_Trip_Show_Default) with HTML5
-* Meet TripIt's Jr Platform Dev requirements as much as possible
+* Meet [TripIt's Jr Platform Dev requirements](https://github.com/masayo/masayo.github.io/wiki/TripIt-Jr-Platform-Dev-Requirements) as much as possible
 
 ## Schedule 
 #### Week 1 & 2:  Oct 2-9
