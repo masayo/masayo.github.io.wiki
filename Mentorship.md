@@ -11,7 +11,7 @@ _HTML5, CSS Brush up_
 
 #### Week 3:  Oct 16
 _HTML5/CSS Week 2_
-* go though [HTML Basic Tutorials](https://www.w3schools.com/html/html_xhtml.asp)
+* go though [HTML Basic Tutorials](https://www.w3schools.com/html/default.asp)
 * Working Sample: drag&drop using HTML5
 
 #### Week 4:  Oct 23
